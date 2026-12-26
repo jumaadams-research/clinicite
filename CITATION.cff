@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use CliniCite, please cite it."
+title: "CliniCite: Verifiable Clinical Question Answering and Expert-Validated LLM Judges"
+authors:
+  - family-names: Awiti
+    given-names: Juma Adams
+    orcid: "https://orcid.org/0009-0001-4548-2758"
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/jumaadams-research/clinicite"

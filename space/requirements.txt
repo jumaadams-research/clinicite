@@ -1,0 +1,1 @@
+clinicite[app,llm,retrieval] @ git+https://github.com/jumaadams-research/clinicite.git
